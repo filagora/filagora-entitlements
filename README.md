@@ -144,6 +144,10 @@ Publish the config if you want to change it: `php artisan vendor:publish --tag=f
 - **A super-user bypass**: bind your own `SuperUserCheck` in the container to grant every
   entitlement to certain users (for example a role). The default bypasses nobody.
 
+Step-by-step guides: [give your first user access](docs/give-your-first-user-access.md),
+[declare and check an entitlement](docs/declare-and-check-an-entitlement.md) and
+[grant entitlements from your own rules](docs/grant-entitlements-from-your-own-rules.md).
+
 ## Testing
 
 ```bash
